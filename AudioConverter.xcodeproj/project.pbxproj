@@ -1,0 +1,505 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		48F116B1971191620E3F4FA7 /* AudioConversionServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F2A3241A61437FA66DC5277 /* AudioConversionServiceTests.swift */; };
+		595555D9F45D7BBE97496C38 /* HistoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF9986FAA3A109C6929786F4 /* HistoryListView.swift */; };
+		689810E896AF3FFA37029D7E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 11E41DE679744520899E75D7 /* Assets.xcassets */; };
+		6AC36F429010C3098DC8E41D /* FileStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72E54EA40A4C99DC205E82E4 /* FileStorageService.swift */; };
+		7AF17A2977A55E01A7A15BF0 /* AudioConverterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7BF1FE6422BB74A64F92656 /* AudioConverterApp.swift */; };
+		7E0D9CDBBA82D081BD125AF2 /* ConversionError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60954B609935309B227C70C1 /* ConversionError.swift */; };
+		844AF1AD06D60A94071A0772 /* AudioPlayerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C9F930596A7B9ED5680E9B8 /* AudioPlayerService.swift */; };
+		9B82C2025871BB5D4AF44F3F /* AudioMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C45A29AF564BC4EC420F20 /* AudioMetadata.swift */; };
+		9D4B19392AD377F187C3418B /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = C728F41D257F7691BB300EC3 /* AppConstants.swift */; };
+		AA4D19164FF03FB4B82D2F31 /* PCMSourceConfigSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E2520ADD050049C2B70BA2C /* PCMSourceConfigSheet.swift */; };
+		BF058747FF6E4C40C82EA8BE /* AudioServicesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5649F65C86371B344FDA9B20 /* AudioServicesTests.swift */; };
+		C067B2FD6A1249FE4F31E187 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 726E15520FEC40304F695B54 /* ContentView.swift */; };
+		C9704D135111499F4F114233 /* AudioFormatSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2322E43F8A8C0F9EAE50D3D6 /* AudioFormatSpec.swift */; };
+		CC3E9991C4C3C94FA149F16C /* AudioConversionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A958AF1036B387A194A31C34 /* AudioConversionService.swift */; };
+		CDAC66CBAE2B7FED9B945577 /* AudioMetadataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9825FBBEA40DDFE7215477A5 /* AudioMetadataService.swift */; };
+		D10106AB153EC989C0AEB874 /* AudioModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABC1044D1B13311C31715478 /* AudioModelsTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		69B8D98A5C0F8197F1A525C3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3B3E601E34B62C01C63FFE44 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BA863EF6FCCF9DB06701D4AC;
+			remoteInfo = AudioConverter;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		11E41DE679744520899E75D7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2322E43F8A8C0F9EAE50D3D6 /* AudioFormatSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioFormatSpec.swift; sourceTree = "<group>"; };
+		2D0C9B6CDC172FE6D0C4CD7F /* AudioConverter.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AudioConverter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4F2A3241A61437FA66DC5277 /* AudioConversionServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioConversionServiceTests.swift; sourceTree = "<group>"; };
+		5649F65C86371B344FDA9B20 /* AudioServicesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioServicesTests.swift; sourceTree = "<group>"; };
+		5C9F930596A7B9ED5680E9B8 /* AudioPlayerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayerService.swift; sourceTree = "<group>"; };
+		5E2520ADD050049C2B70BA2C /* PCMSourceConfigSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PCMSourceConfigSheet.swift; sourceTree = "<group>"; };
+		60954B609935309B227C70C1 /* ConversionError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionError.swift; sourceTree = "<group>"; };
+		726E15520FEC40304F695B54 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		72E54EA40A4C99DC205E82E4 /* FileStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileStorageService.swift; sourceTree = "<group>"; };
+		9825FBBEA40DDFE7215477A5 /* AudioMetadataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMetadataService.swift; sourceTree = "<group>"; };
+		A42E90692590A02636F703CC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A958AF1036B387A194A31C34 /* AudioConversionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioConversionService.swift; sourceTree = "<group>"; };
+		ABC1044D1B13311C31715478 /* AudioModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioModelsTests.swift; sourceTree = "<group>"; };
+		B7BF1FE6422BB74A64F92656 /* AudioConverterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioConverterApp.swift; sourceTree = "<group>"; };
+		C4C45A29AF564BC4EC420F20 /* AudioMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMetadata.swift; sourceTree = "<group>"; };
+		C728F41D257F7691BB300EC3 /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConstants.swift; sourceTree = "<group>"; };
+		CF9986FAA3A109C6929786F4 /* HistoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryListView.swift; sourceTree = "<group>"; };
+		EB44C3EAD53800AA2A8F9B36 /* AudioConverterTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AudioConverterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		67282F1A8027595DC0B3FEDD /* AudioConverterTests */ = {
+			isa = PBXGroup;
+			children = (
+				4F2A3241A61437FA66DC5277 /* AudioConversionServiceTests.swift */,
+				ABC1044D1B13311C31715478 /* AudioModelsTests.swift */,
+				5649F65C86371B344FDA9B20 /* AudioServicesTests.swift */,
+			);
+			path = AudioConverterTests;
+			sourceTree = "<group>";
+		};
+		8C62355B248E04685C33F192 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				726E15520FEC40304F695B54 /* ContentView.swift */,
+				CF9986FAA3A109C6929786F4 /* HistoryListView.swift */,
+				5E2520ADD050049C2B70BA2C /* PCMSourceConfigSheet.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AB54763FF5D1665F4F5F6F42 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2D0C9B6CDC172FE6D0C4CD7F /* AudioConverter.app */,
+				EB44C3EAD53800AA2A8F9B36 /* AudioConverterTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BD626DDFF6B0CDE0097C4C76 /* AudioConverter */ = {
+			isa = PBXGroup;
+			children = (
+				BE24179D7EF475F866A41C65 /* App */,
+				D6F3C62CAF9324899E03977F /* Models */,
+				D86C205877434138BB0DA612 /* Resources */,
+				C2136ECF15239BE850F3F425 /* Services */,
+				8C62355B248E04685C33F192 /* Views */,
+			);
+			path = AudioConverter;
+			sourceTree = "<group>";
+		};
+		BE24179D7EF475F866A41C65 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C728F41D257F7691BB300EC3 /* AppConstants.swift */,
+				B7BF1FE6422BB74A64F92656 /* AudioConverterApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C2136ECF15239BE850F3F425 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A958AF1036B387A194A31C34 /* AudioConversionService.swift */,
+				9825FBBEA40DDFE7215477A5 /* AudioMetadataService.swift */,
+				5C9F930596A7B9ED5680E9B8 /* AudioPlayerService.swift */,
+				72E54EA40A4C99DC205E82E4 /* FileStorageService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D6F3C62CAF9324899E03977F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2322E43F8A8C0F9EAE50D3D6 /* AudioFormatSpec.swift */,
+				C4C45A29AF564BC4EC420F20 /* AudioMetadata.swift */,
+				60954B609935309B227C70C1 /* ConversionError.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D86C205877434138BB0DA612 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				11E41DE679744520899E75D7 /* Assets.xcassets */,
+				A42E90692590A02636F703CC /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		F3C272280162A068D6EB41DB = {
+			isa = PBXGroup;
+			children = (
+				BD626DDFF6B0CDE0097C4C76 /* AudioConverter */,
+				67282F1A8027595DC0B3FEDD /* AudioConverterTests */,
+				AB54763FF5D1665F4F5F6F42 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		51FAA4DE2449FE4AEA768793 /* AudioConverterTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4AEBB58FF515B64F9CDDED7A /* Build configuration list for PBXNativeTarget "AudioConverterTests" */;
+			buildPhases = (
+				FF1ED98E0632A9DF60E0299B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F0A4DF61CC366171AD2B2A5D /* PBXTargetDependency */,
+			);
+			name = AudioConverterTests;
+			packageProductDependencies = (
+			);
+			productName = AudioConverterTests;
+			productReference = EB44C3EAD53800AA2A8F9B36 /* AudioConverterTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BA863EF6FCCF9DB06701D4AC /* AudioConverter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A19A7AC40A3F23D4F5A727FD /* Build configuration list for PBXNativeTarget "AudioConverter" */;
+			buildPhases = (
+				E64197B4C5CB1B09B57B81BE /* Sources */,
+				8C31DFE2B4634B56A7F6E00F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AudioConverter;
+			packageProductDependencies = (
+			);
+			productName = AudioConverter;
+			productReference = 2D0C9B6CDC172FE6D0C4CD7F /* AudioConverter.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3B3E601E34B62C01C63FFE44 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					BA863EF6FCCF9DB06701D4AC = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 2C031E66D2F92AA28CDC7001 /* Build configuration list for PBXProject "AudioConverter" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F3C272280162A068D6EB41DB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AB54763FF5D1665F4F5F6F42 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BA863EF6FCCF9DB06701D4AC /* AudioConverter */,
+				51FAA4DE2449FE4AEA768793 /* AudioConverterTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8C31DFE2B4634B56A7F6E00F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				689810E896AF3FFA37029D7E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E64197B4C5CB1B09B57B81BE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9D4B19392AD377F187C3418B /* AppConstants.swift in Sources */,
+				CC3E9991C4C3C94FA149F16C /* AudioConversionService.swift in Sources */,
+				7AF17A2977A55E01A7A15BF0 /* AudioConverterApp.swift in Sources */,
+				C9704D135111499F4F114233 /* AudioFormatSpec.swift in Sources */,
+				9B82C2025871BB5D4AF44F3F /* AudioMetadata.swift in Sources */,
+				CDAC66CBAE2B7FED9B945577 /* AudioMetadataService.swift in Sources */,
+				844AF1AD06D60A94071A0772 /* AudioPlayerService.swift in Sources */,
+				C067B2FD6A1249FE4F31E187 /* ContentView.swift in Sources */,
+				7E0D9CDBBA82D081BD125AF2 /* ConversionError.swift in Sources */,
+				6AC36F429010C3098DC8E41D /* FileStorageService.swift in Sources */,
+				595555D9F45D7BBE97496C38 /* HistoryListView.swift in Sources */,
+				AA4D19164FF03FB4B82D2F31 /* PCMSourceConfigSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FF1ED98E0632A9DF60E0299B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				48F116B1971191620E3F4FA7 /* AudioConversionServiceTests.swift in Sources */,
+				D10106AB153EC989C0AEB874 /* AudioModelsTests.swift in Sources */,
+				BF058747FF6E4C40C82EA8BE /* AudioServicesTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F0A4DF61CC366171AD2B2A5D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BA863EF6FCCF9DB06701D4AC /* AudioConverter */;
+			targetProxy = 69B8D98A5C0F8197F1A525C3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		268C281F403A9DE1D8DBD834 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		42BCFCD0957071E3A8C5678B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		B08A9626C8156EE8CFBEB4E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.xyfly.audioconverter.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AudioConverter.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AudioConverter";
+			};
+			name = Release;
+		};
+		B11919D6FB1477779C192ED0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.xyfly.audioconverter.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AudioConverter.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AudioConverter";
+			};
+			name = Debug;
+		};
+		B791EF3127B72C0E759B0C15 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AudioConverter/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.xyfly.audioconverter;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E175F21D17EF6B10AA8EDCFC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AudioConverter/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.xyfly.audioconverter;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2C031E66D2F92AA28CDC7001 /* Build configuration list for PBXProject "AudioConverter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				268C281F403A9DE1D8DBD834 /* Debug */,
+				42BCFCD0957071E3A8C5678B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4AEBB58FF515B64F9CDDED7A /* Build configuration list for PBXNativeTarget "AudioConverterTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11919D6FB1477779C192ED0 /* Debug */,
+				B08A9626C8156EE8CFBEB4E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A19A7AC40A3F23D4F5A727FD /* Build configuration list for PBXNativeTarget "AudioConverter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E175F21D17EF6B10AA8EDCFC /* Debug */,
+				B791EF3127B72C0E759B0C15 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3B3E601E34B62C01C63FFE44 /* Project object */;
+}

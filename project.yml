@@ -1,0 +1,57 @@
+name: AudioConverter
+options:
+  bundleIdPrefix: io.github.xyfly
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  AudioConverter:
+    type: application
+    platform: iOS
+    sources:
+      - path: AudioConverter
+        excludes:
+          - "**/.gitkeep"
+    info:
+      path: AudioConverter/Resources/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.xyfly.audioconverter
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: NO
+
+  AudioConverterTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: AudioConverterTests
+    dependencies:
+      - target: AudioConverter
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.xyfly.audioconverter.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/AudioConverter.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AudioConverter"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+
+schemes:
+  AudioConverter:
+    build:
+      targets:
+        AudioConverter: all
+        AudioConverterTests: [test]
+    test:
+      targets:
+        - AudioConverterTests
