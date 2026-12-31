@@ -1,0 +1,36 @@
+
+---
+
+### 2. `.gitignore`（Xcode / Swift 专用）
+
+```gitignore
+# macOS & Windows 系统缓存
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Xcode 用户配置与构建产物
+*.xcuserdata/
+xcuserdata/
+DerivedData/
+build/
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+
+# 签名与敏感凭据（严禁提交到仓库）
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+.env
+*.local
