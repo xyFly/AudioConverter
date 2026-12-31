@@ -13,6 +13,7 @@
 		6AC36F429010C3098DC8E41D /* FileStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72E54EA40A4C99DC205E82E4 /* FileStorageService.swift */; };
 		7123166425CE4A31B025AA27 /* AudioConverterShareExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8A443D063EA22ED1EE024DED /* AudioConverterShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		7AF17A2977A55E01A7A15BF0 /* AudioConverterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7BF1FE6422BB74A64F92656 /* AudioConverterApp.swift */; };
+		7D027DA0ABF6B0E14C772CA0 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 5C1F76634F5E225044ED78B9 /* PrivacyInfo.xcprivacy */; };
 		7E0D9CDBBA82D081BD125AF2 /* ConversionError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60954B609935309B227C70C1 /* ConversionError.swift */; };
 		844AF1AD06D60A94071A0772 /* AudioPlayerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C9F930596A7B9ED5680E9B8 /* AudioPlayerService.swift */; };
 		94CCD40762ED04DFA03A9BD6 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B1C19F86D4C7261630621D /* ShareViewController.swift */; };
@@ -62,15 +63,16 @@
 		0A10C80430966B11C61ABEEA /* AudioConverter.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AudioConverter.entitlements; sourceTree = "<group>"; };
 		11E41DE679744520899E75D7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		2322E43F8A8C0F9EAE50D3D6 /* AudioFormatSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioFormatSpec.swift; sourceTree = "<group>"; };
-		2D0C9B6CDC172FE6D0C4CD7F /* AudioConverter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AudioConverter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D0C9B6CDC172FE6D0C4CD7F /* AudioConverter.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AudioConverter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4F2A3241A61437FA66DC5277 /* AudioConversionServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioConversionServiceTests.swift; sourceTree = "<group>"; };
 		5649F65C86371B344FDA9B20 /* AudioServicesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioServicesTests.swift; sourceTree = "<group>"; };
+		5C1F76634F5E225044ED78B9 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		5C9F930596A7B9ED5680E9B8 /* AudioPlayerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayerService.swift; sourceTree = "<group>"; };
 		5E2520ADD050049C2B70BA2C /* PCMSourceConfigSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PCMSourceConfigSheet.swift; sourceTree = "<group>"; };
 		60954B609935309B227C70C1 /* ConversionError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionError.swift; sourceTree = "<group>"; };
 		726E15520FEC40304F695B54 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		72E54EA40A4C99DC205E82E4 /* FileStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileStorageService.swift; sourceTree = "<group>"; };
-		8A443D063EA22ED1EE024DED /* AudioConverterShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AudioConverterShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A443D063EA22ED1EE024DED /* AudioConverterShareExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = AudioConverterShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		91D932BD8E66E9F7CB92F962 /* AudioConverterShareExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AudioConverterShareExtension.entitlements; sourceTree = "<group>"; };
 		9825FBBEA40DDFE7215477A5 /* AudioMetadataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMetadataService.swift; sourceTree = "<group>"; };
 		A0B1C19F86D4C7261630621D /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
@@ -164,6 +166,7 @@
 				11E41DE679744520899E75D7 /* Assets.xcassets */,
 				0A10C80430966B11C61ABEEA /* AudioConverter.entitlements */,
 				A42E90692590A02636F703CC /* Info.plist */,
+				5C1F76634F5E225044ED78B9 /* PrivacyInfo.xcprivacy */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -295,6 +298,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				689810E896AF3FFA37029D7E /* Assets.xcassets in Resources */,
+				7D027DA0ABF6B0E14C772CA0 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -531,7 +535,6 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.xyfly.audioconverter;
-				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -551,7 +554,6 @@
 					"@executable_path/../../Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.xyfly.audioconverter.share;
-				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -574,7 +576,6 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.xyfly.audioconverter;
-				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -594,7 +595,6 @@
 					"@executable_path/../../Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.xyfly.audioconverter.share;
-				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
