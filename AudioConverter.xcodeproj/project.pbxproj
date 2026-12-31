@@ -195,7 +195,11 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					51FAA4DE2449FE4AEA768793 = {
+						DevelopmentTeam = RJ5836QL46;
+					};
 					BA863EF6FCCF9DB06701D4AC = {
+						DevelopmentTeam = RJ5836QL46;
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -401,6 +405,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = RJ5836QL46;
 				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -418,6 +423,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = RJ5836QL46;
 				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -438,6 +444,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = RJ5836QL46;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = AudioConverter/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -457,6 +464,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = RJ5836QL46;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = AudioConverter/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
