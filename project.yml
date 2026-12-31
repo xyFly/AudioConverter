@@ -27,6 +27,10 @@ targets:
         CFBundleDisplayName: AudioConverter
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleURLTypes:
+          - CFBundleURLName: io.github.xyfly.audioconverter
+            CFBundleURLSchemes:
+              - audioconverter
         CFBundleDocumentTypes:
           - CFBundleTypeName: Audio
             LSHandlerRank: Alternate
@@ -58,6 +62,11 @@ targets:
           - UIInterfaceOrientationPortraitUpsideDown
           - UIInterfaceOrientationLandscapeLeft
           - UIInterfaceOrientationLandscapeRight
+    entitlements:
+      path: AudioConverter/Resources/AudioConverter.entitlements
+    dependencies:
+      - target: AudioConverterShareExtension
+        embed: true
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: io.github.xyfly.audioconverter
@@ -67,6 +76,35 @@ targets:
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         CODE_SIGN_STYLE: Automatic
         GENERATE_INFOPLIST_FILE: NO
+
+  AudioConverterShareExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: AudioConverterShareExtension
+    info:
+      path: AudioConverterShareExtension/Info.plist
+      properties:
+        CFBundleDisplayName: AudioConverter
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsMovieWithMaxCount: 1
+              NSExtensionActivationSupportsFileWithMaxCount: 1
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
+    entitlements:
+      path: AudioConverterShareExtension/AudioConverterShareExtension.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.xyfly.audioconverter.share
+        DEVELOPMENT_TEAM: RJ5836QL46
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: NO
+        SKIP_INSTALL: YES
 
   AudioConverterTests:
     type: bundle.unit-test

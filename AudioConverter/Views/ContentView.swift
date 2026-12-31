@@ -90,13 +90,46 @@ final class AudioConverterViewModel: ObservableObject {
         Task { [weak self] in
             guard let self else { return }
             do {
-                let importedURL = try await self.storageService.importExternalFile(from: url)
-                await self.loadImportedSource(url: importedURL)
+                if url.scheme?.lowercased() == AppConstants.urlScheme {
+                    let (sharedFileURL, sharedFolderURL) = try Self.resolveAppGroupImportURL(from: url)
+                    let importedURL = try await self.storageService.importExternalFile(from: sharedFileURL)
+                    try? FileManager.default.removeItem(at: sharedFolderURL)
+                    await self.loadImportedSource(url: importedURL)
+                } else {
+                    let importedURL = try await self.storageService.importExternalFile(from: url)
+                    await self.loadImportedSource(url: importedURL)
+                }
             } catch {
                 self.isLoadingSource = false
                 self.presentError(title: "导入失败", error: error)
             }
         }
+    }
+
+    private static func resolveAppGroupImportURL(from url: URL) throws -> (fileURL: URL, folderURL: URL) {
+        guard url.host?.lowercased() == "import",
+              let components = URLComponents(url: url, resolvingAgainstBaseURL: false),
+              let idValue = components.queryItems?.first(where: { $0.name == "id" })?.value,
+              let fileName = components.queryItems?.first(where: { $0.name == "name" })?.value,
+              !idValue.isEmpty,
+              !fileName.isEmpty else {
+            throw ConversionError.readFailed(detail: "共享链接参数无效。")
+        }
+
+        let safeID = URL(fileURLWithPath: idValue).lastPathComponent
+        let safeFileName = URL(fileURLWithPath: fileName).lastPathComponent
+
+        guard let containerURL = FileManager.default.containerURL(
+            forSecurityApplicationGroupIdentifier: AppConstants.appGroupIdentifier
+        ) else {
+            throw ConversionError.fileAccessDenied(fileName: safeFileName)
+        }
+
+        let folderURL = containerURL
+            .appendingPathComponent(AppConstants.sharedImportsDirectoryName, isDirectory: true)
+            .appendingPathComponent(safeID, isDirectory: true)
+        let fileURL = folderURL.appendingPathComponent(safeFileName)
+        return (fileURL, folderURL)
     }
 
     func handleSelectedPhotoItem(_ item: PhotosPickerItem?) {

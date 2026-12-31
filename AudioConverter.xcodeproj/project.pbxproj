@@ -11,9 +11,11 @@
 		595555D9F45D7BBE97496C38 /* HistoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF9986FAA3A109C6929786F4 /* HistoryListView.swift */; };
 		689810E896AF3FFA37029D7E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 11E41DE679744520899E75D7 /* Assets.xcassets */; };
 		6AC36F429010C3098DC8E41D /* FileStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72E54EA40A4C99DC205E82E4 /* FileStorageService.swift */; };
+		7123166425CE4A31B025AA27 /* AudioConverterShareExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8A443D063EA22ED1EE024DED /* AudioConverterShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		7AF17A2977A55E01A7A15BF0 /* AudioConverterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7BF1FE6422BB74A64F92656 /* AudioConverterApp.swift */; };
 		7E0D9CDBBA82D081BD125AF2 /* ConversionError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60954B609935309B227C70C1 /* ConversionError.swift */; };
 		844AF1AD06D60A94071A0772 /* AudioPlayerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C9F930596A7B9ED5680E9B8 /* AudioPlayerService.swift */; };
+		94CCD40762ED04DFA03A9BD6 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B1C19F86D4C7261630621D /* ShareViewController.swift */; };
 		9B82C2025871BB5D4AF44F3F /* AudioMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C45A29AF564BC4EC420F20 /* AudioMetadata.swift */; };
 		9D4B19392AD377F187C3418B /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = C728F41D257F7691BB300EC3 /* AppConstants.swift */; };
 		AA4D19164FF03FB4B82D2F31 /* PCMSourceConfigSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E2520ADD050049C2B70BA2C /* PCMSourceConfigSheet.swift */; };
@@ -33,12 +35,34 @@
 			remoteGlobalIDString = BA863EF6FCCF9DB06701D4AC;
 			remoteInfo = AudioConverter;
 		};
+		7E5352FE141397E7640C7B6A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3B3E601E34B62C01C63FFE44 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DB3141A07382319DFE05754B;
+			remoteInfo = AudioConverterShareExtension;
+		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		E78C4F3E98A91CC9EB0D8A9E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				7123166425CE4A31B025AA27 /* AudioConverterShareExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		0A10C80430966B11C61ABEEA /* AudioConverter.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AudioConverter.entitlements; sourceTree = "<group>"; };
 		11E41DE679744520899E75D7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		2322E43F8A8C0F9EAE50D3D6 /* AudioFormatSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioFormatSpec.swift; sourceTree = "<group>"; };
-		2D0C9B6CDC172FE6D0C4CD7F /* AudioConverter.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AudioConverter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D0C9B6CDC172FE6D0C4CD7F /* AudioConverter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AudioConverter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4F2A3241A61437FA66DC5277 /* AudioConversionServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioConversionServiceTests.swift; sourceTree = "<group>"; };
 		5649F65C86371B344FDA9B20 /* AudioServicesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioServicesTests.swift; sourceTree = "<group>"; };
 		5C9F930596A7B9ED5680E9B8 /* AudioPlayerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayerService.swift; sourceTree = "<group>"; };
@@ -46,11 +70,15 @@
 		60954B609935309B227C70C1 /* ConversionError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionError.swift; sourceTree = "<group>"; };
 		726E15520FEC40304F695B54 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		72E54EA40A4C99DC205E82E4 /* FileStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileStorageService.swift; sourceTree = "<group>"; };
+		8A443D063EA22ED1EE024DED /* AudioConverterShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AudioConverterShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		91D932BD8E66E9F7CB92F962 /* AudioConverterShareExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AudioConverterShareExtension.entitlements; sourceTree = "<group>"; };
 		9825FBBEA40DDFE7215477A5 /* AudioMetadataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMetadataService.swift; sourceTree = "<group>"; };
+		A0B1C19F86D4C7261630621D /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
 		A42E90692590A02636F703CC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		A958AF1036B387A194A31C34 /* AudioConversionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioConversionService.swift; sourceTree = "<group>"; };
 		ABC1044D1B13311C31715478 /* AudioModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioModelsTests.swift; sourceTree = "<group>"; };
 		B7BF1FE6422BB74A64F92656 /* AudioConverterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioConverterApp.swift; sourceTree = "<group>"; };
+		C37EC1684B4BD49B986E54F5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		C4C45A29AF564BC4EC420F20 /* AudioMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMetadata.swift; sourceTree = "<group>"; };
 		C728F41D257F7691BB300EC3 /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConstants.swift; sourceTree = "<group>"; };
 		CF9986FAA3A109C6929786F4 /* HistoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryListView.swift; sourceTree = "<group>"; };
@@ -82,6 +110,7 @@
 			isa = PBXGroup;
 			children = (
 				2D0C9B6CDC172FE6D0C4CD7F /* AudioConverter.app */,
+				8A443D063EA22ED1EE024DED /* AudioConverterShareExtension.appex */,
 				EB44C3EAD53800AA2A8F9B36 /* AudioConverterTests.xctest */,
 			);
 			name = Products;
@@ -133,15 +162,27 @@
 			isa = PBXGroup;
 			children = (
 				11E41DE679744520899E75D7 /* Assets.xcassets */,
+				0A10C80430966B11C61ABEEA /* AudioConverter.entitlements */,
 				A42E90692590A02636F703CC /* Info.plist */,
 			);
 			path = Resources;
+			sourceTree = "<group>";
+		};
+		EB47C4E4E88251DEB3B768B9 /* AudioConverterShareExtension */ = {
+			isa = PBXGroup;
+			children = (
+				91D932BD8E66E9F7CB92F962 /* AudioConverterShareExtension.entitlements */,
+				C37EC1684B4BD49B986E54F5 /* Info.plist */,
+				A0B1C19F86D4C7261630621D /* ShareViewController.swift */,
+			);
+			path = AudioConverterShareExtension;
 			sourceTree = "<group>";
 		};
 		F3C272280162A068D6EB41DB = {
 			isa = PBXGroup;
 			children = (
 				BD626DDFF6B0CDE0097C4C76 /* AudioConverter */,
+				EB47C4E4E88251DEB3B768B9 /* AudioConverterShareExtension */,
 				67282F1A8027595DC0B3FEDD /* AudioConverterTests */,
 				AB54763FF5D1665F4F5F6F42 /* Products */,
 			);
@@ -174,10 +215,12 @@
 			buildPhases = (
 				E64197B4C5CB1B09B57B81BE /* Sources */,
 				8C31DFE2B4634B56A7F6E00F /* Resources */,
+				E78C4F3E98A91CC9EB0D8A9E /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				0163F87D610AD92CDB33DBA3 /* PBXTargetDependency */,
 			);
 			name = AudioConverter;
 			packageProductDependencies = (
@@ -185,6 +228,23 @@
 			productName = AudioConverter;
 			productReference = 2D0C9B6CDC172FE6D0C4CD7F /* AudioConverter.app */;
 			productType = "com.apple.product-type.application";
+		};
+		DB3141A07382319DFE05754B /* AudioConverterShareExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1615E4AA7D7AE720A734F85 /* Build configuration list for PBXNativeTarget "AudioConverterShareExtension" */;
+			buildPhases = (
+				419FB5D69C9715594AA06AFC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AudioConverterShareExtension;
+			packageProductDependencies = (
+			);
+			productName = AudioConverterShareExtension;
+			productReference = 8A443D063EA22ED1EE024DED /* AudioConverterShareExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -199,6 +259,10 @@
 						DevelopmentTeam = RJ5836QL46;
 					};
 					BA863EF6FCCF9DB06701D4AC = {
+						DevelopmentTeam = RJ5836QL46;
+						ProvisioningStyle = Automatic;
+					};
+					DB3141A07382319DFE05754B = {
 						DevelopmentTeam = RJ5836QL46;
 						ProvisioningStyle = Automatic;
 					};
@@ -219,6 +283,7 @@
 			projectRoot = "";
 			targets = (
 				BA863EF6FCCF9DB06701D4AC /* AudioConverter */,
+				DB3141A07382319DFE05754B /* AudioConverterShareExtension */,
 				51FAA4DE2449FE4AEA768793 /* AudioConverterTests */,
 			);
 		};
@@ -236,6 +301,14 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		419FB5D69C9715594AA06AFC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94CCD40762ED04DFA03A9BD6 /* ShareViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E64197B4C5CB1B09B57B81BE /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -268,6 +341,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		0163F87D610AD92CDB33DBA3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DB3141A07382319DFE05754B /* AudioConverterShareExtension */;
+			targetProxy = 7E5352FE141397E7640C7B6A /* PBXContainerItemProxy */;
+		};
 		F0A4DF61CC366171AD2B2A5D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = BA863EF6FCCF9DB06701D4AC /* AudioConverter */;
@@ -442,6 +520,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AudioConverter/Resources/AudioConverter.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = RJ5836QL46;
@@ -452,7 +531,29 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.xyfly.audioconverter;
+				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D1625ED4C0750A3C64CB3FB7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = AudioConverterShareExtension/AudioConverterShareExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = RJ5836QL46;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AudioConverterShareExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.xyfly.audioconverter.share;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -462,6 +563,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AudioConverter/Resources/AudioConverter.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = RJ5836QL46;
@@ -472,7 +574,29 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.xyfly.audioconverter;
+				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F2B6D44CCE4694716FCD5391 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = AudioConverterShareExtension/AudioConverterShareExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = RJ5836QL46;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AudioConverterShareExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.xyfly.audioconverter.share;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -503,6 +627,15 @@
 			buildConfigurations = (
 				E175F21D17EF6B10AA8EDCFC /* Debug */,
 				B791EF3127B72C0E759B0C15 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F1615E4AA7D7AE720A734F85 /* Build configuration list for PBXNativeTarget "AudioConverterShareExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2B6D44CCE4694716FCD5391 /* Debug */,
+				D1625ED4C0750A3C64CB3FB7 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

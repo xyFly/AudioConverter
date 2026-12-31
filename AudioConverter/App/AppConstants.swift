@@ -22,4 +22,13 @@ enum AppConstants {
 
     /// 最小可用磁盘空间安全余量（字节）
     static let minimumFreeSpaceMarginBytes: Int64 = 10 * 1024 * 1024
+
+    /// App Group 标识符（主 App 与 Share Extension 共享导入文件）
+    static let appGroupIdentifier = "group.io.github.xyfly.audioconverter"
+
+    /// App Group 共享导入子目录名
+    static let sharedImportsDirectoryName = "SharedImports"
+
+    /// 主 App 自定义 URL Scheme（用于 Share Extension 唤醒导入）
+    static let urlScheme = "audioconverter"
 }
