@@ -179,4 +179,40 @@ final class AudioModelsTests: XCTestCase {
         XCTAssertNotNil(ConversionError.insufficientDiskSpace(requiredBytes: 1024, availableBytes: 512).errorDescription)
         XCTAssertNotNil(ConversionError.emptyAudioFile(fileName: "a.wav").recoverySuggestion)
     }
+
+    func testConversionPresetsValidity() {
+        for preset in ConversionPreset.allCases {
+            XCTAssertNoThrow(try preset.spec.validate())
+            XCTAssertFalse(preset.title.isEmpty)
+            XCTAssertFalse(preset.subtitle.isEmpty)
+        }
+        XCTAssertEqual(ConversionPreset.voice16k.spec.outputFormat, .wav)
+        XCTAssertEqual(ConversionPreset.voice16k.spec.sampleRate, .hz16000)
+        XCTAssertEqual(ConversionPreset.voice16k.spec.channels, .mono)
+        XCTAssertEqual(ConversionPreset.voice16k.spec.bitDepth, .int16)
+
+        XCTAssertEqual(ConversionPreset.podcastM4A.spec.outputFormat, .m4a)
+        XCTAssertEqual(ConversionPreset.podcastM4A.spec.sampleRate, .hz44100)
+        XCTAssertEqual(ConversionPreset.podcastM4A.spec.effectiveAACBitRate, 128_000)
+
+        XCTAssertEqual(ConversionPreset.lossless48k.spec.outputFormat, .wav)
+        XCTAssertEqual(ConversionPreset.lossless48k.spec.sampleRate, .hz48000)
+        XCTAssertEqual(ConversionPreset.lossless48k.spec.bitDepth, .float32)
+    }
+
+    @MainActor
+    func testViewModelPersistsAndRestoresConversionSpec() {
+        let suiteName = "AudioConverterTests.SpecPersistence.\(UUID().uuidString)"
+        guard let defaults = UserDefaults(suiteName: suiteName) else {
+            XCTFail("Failed to create isolated UserDefaults suite")
+            return
+        }
+        defer { defaults.removePersistentDomain(forName: suiteName) }
+
+        let vm1 = AudioConverterViewModel(userDefaults: defaults)
+        vm1.applyPreset(.podcastM4A)
+
+        let vm2 = AudioConverterViewModel(userDefaults: defaults)
+        XCTAssertEqual(vm2.conversionSpec, ConversionPreset.podcastM4A.spec)
+    }
 }

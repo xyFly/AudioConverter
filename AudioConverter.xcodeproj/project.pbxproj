@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		48F116B1971191620E3F4FA7 /* AudioConversionServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F2A3241A61437FA66DC5277 /* AudioConversionServiceTests.swift */; };
+		511624BD9924CAE6EDBDD53C /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 4BFE9395F5B55530A5008C0F /* Localizable.xcstrings */; };
 		595555D9F45D7BBE97496C38 /* HistoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF9986FAA3A109C6929786F4 /* HistoryListView.swift */; };
 		689810E896AF3FFA37029D7E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 11E41DE679744520899E75D7 /* Assets.xcassets */; };
 		6AC36F429010C3098DC8E41D /* FileStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72E54EA40A4C99DC205E82E4 /* FileStorageService.swift */; };
@@ -64,6 +65,7 @@
 		11E41DE679744520899E75D7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		2322E43F8A8C0F9EAE50D3D6 /* AudioFormatSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioFormatSpec.swift; sourceTree = "<group>"; };
 		2D0C9B6CDC172FE6D0C4CD7F /* AudioConverter.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AudioConverter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BFE9395F5B55530A5008C0F /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		4F2A3241A61437FA66DC5277 /* AudioConversionServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioConversionServiceTests.swift; sourceTree = "<group>"; };
 		5649F65C86371B344FDA9B20 /* AudioServicesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioServicesTests.swift; sourceTree = "<group>"; };
 		5C1F76634F5E225044ED78B9 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -166,6 +168,7 @@
 				11E41DE679744520899E75D7 /* Assets.xcassets */,
 				0A10C80430966B11C61ABEEA /* AudioConverter.entitlements */,
 				A42E90692590A02636F703CC /* Info.plist */,
+				4BFE9395F5B55530A5008C0F /* Localizable.xcstrings */,
 				5C1F76634F5E225044ED78B9 /* PrivacyInfo.xcprivacy */,
 			);
 			path = Resources;
@@ -272,11 +275,12 @@
 				};
 			};
 			buildConfigurationList = 2C031E66D2F92AA28CDC7001 /* Build configuration list for PBXProject "AudioConverter" */;
-			developmentRegion = en;
+			developmentRegion = "zh-Hans";
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				Base,
 				en,
+				"zh-Hans",
 			);
 			mainGroup = F3C272280162A068D6EB41DB;
 			minimizedProjectReferenceProxies = 1;
@@ -298,6 +302,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				689810E896AF3FFA37029D7E /* Assets.xcassets in Resources */,
+				511624BD9924CAE6EDBDD53C /* Localizable.xcstrings in Resources */,
 				7D027DA0ABF6B0E14C772CA0 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -411,7 +416,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -471,7 +476,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";

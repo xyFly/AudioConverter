@@ -104,8 +104,8 @@ enum AudioChannelLayout: Int, CaseIterable, Identifiable, Codable, Hashable, Sen
 
     var displayName: String {
         switch self {
-        case .mono: return "单声道"
-        case .stereo: return "立体声"
+        case .mono: return String(localized: "单声道")
+        case .stereo: return String(localized: "立体声")
         }
     }
 }
@@ -147,8 +147,8 @@ enum PCMByteOrder: String, CaseIterable, Identifiable, Codable, Hashable, Sendab
 
     var displayName: String {
         switch self {
-        case .littleEndian: return "小端序 (LE)"
-        case .bigEndian: return "大端序 (BE)"
+        case .littleEndian: return String(localized: "小端序 (LE)")
+        case .bigEndian: return String(localized: "大端序 (BE)")
         }
     }
 }
@@ -343,6 +343,62 @@ struct AudioConversionSpec: Codable, Hashable, Sendable {
             ]
         case .pcm:
             return [:]
+        }
+    }
+}
+
+enum ConversionPreset: String, CaseIterable, Identifiable, Sendable {
+    case voice16k
+    case podcastM4A
+    case lossless48k
+
+    var id: String { rawValue }
+
+    var title: String {
+        switch self {
+        case .voice16k:
+            return String(localized: "语音 16kHz")
+        case .podcastM4A:
+            return String(localized: "播客 M4A")
+        case .lossless48k:
+            return String(localized: "无损 48kHz")
+        }
+    }
+
+    var subtitle: String {
+        switch self {
+        case .voice16k:
+            return String(localized: "16 kHz · 单声道 · 16-bit WAV")
+        case .podcastM4A:
+            return String(localized: "44.1 kHz · 立体声 · 128 kbps M4A")
+        case .lossless48k:
+            return String(localized: "48 kHz · 立体声 · 32-bit Float WAV")
+        }
+    }
+
+    var spec: AudioConversionSpec {
+        switch self {
+        case .voice16k:
+            return AudioConversionSpec(
+                outputFormat: .wav,
+                sampleRate: .hz16000,
+                channels: .mono,
+                bitDepth: .int16
+            )
+        case .podcastM4A:
+            return AudioConversionSpec(
+                outputFormat: .m4a,
+                sampleRate: .hz44100,
+                channels: .stereo,
+                aacBitRate: 128_000
+            )
+        case .lossless48k:
+            return AudioConversionSpec(
+                outputFormat: .wav,
+                sampleRate: .hz48000,
+                channels: .stereo,
+                bitDepth: .float32
+            )
         }
     }
 }

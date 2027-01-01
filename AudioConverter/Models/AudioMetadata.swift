@@ -7,9 +7,9 @@ enum SourceMediaKind: String, Codable, Hashable, Sendable {
 
     var displayName: String {
         switch self {
-        case .audio: return "音频"
-        case .rawPCM: return "裸 PCM"
-        case .video: return "视频/录屏"
+        case .audio: return String(localized: "音频")
+        case .rawPCM: return String(localized: "裸 PCM")
+        case .video: return String(localized: "视频/录屏")
         }
     }
 }
@@ -77,7 +77,7 @@ struct AudioMetadata: Identifiable, Codable, Hashable, Sendable {
 
     var formattedSampleRate: String {
         guard sampleRate.isFinite, sampleRate > 0 else {
-            return "未知"
+            return String(localized: "未知")
         }
         let kHz = sampleRate / 1000.0
         if abs(kHz.rounded() - kHz) < 0.001 {
@@ -91,10 +91,10 @@ struct AudioMetadata: Identifiable, Codable, Hashable, Sendable {
 
     var formattedChannels: String {
         switch channelCount {
-        case 1: return "单声道"
-        case 2: return "立体声"
-        case let count where count > 2: return "\(count) 声道"
-        default: return "未知"
+        case 1: return String(localized: "单声道")
+        case 2: return String(localized: "立体声")
+        case let count where count > 2: return String(localized: "\(count) 声道")
+        default: return String(localized: "未知")
         }
     }
 

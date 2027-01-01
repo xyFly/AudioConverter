@@ -31,4 +31,7 @@ enum AppConstants {
 
     /// 主 App 自定义 URL Scheme（用于 Share Extension 唤醒导入）
     static let urlScheme = "audioconverter"
+
+    /// 上次输出参数持久化 Key（UserDefaults）
+    static let lastConversionSpecDefaultsKey = "io.github.xyfly.audioconverter.lastConversionSpec"
 }

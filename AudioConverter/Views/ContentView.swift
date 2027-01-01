@@ -43,7 +43,12 @@ final class AudioConverterViewModel: ObservableObject {
     @Published private(set) var waveformSamples: [Float] = []
     @Published private(set) var isLoadingSource: Bool = false
 
-    @Published var conversionSpec: AudioConversionSpec = AudioConversionSpec()
+    @Published var conversionSpec: AudioConversionSpec = AudioConversionSpec() {
+        didSet {
+            guard !isRestoringSpec else { return }
+            persistConversionSpec()
+        }
+    }
     @Published var customOutputName: String = ""
 
     @Published private(set) var isConverting: Bool = false
@@ -60,12 +65,41 @@ final class AudioConverterViewModel: ObservableObject {
     private let conversionService = AudioConversionService()
     private let metadataService = AudioMetadataService()
     private let storageService = FileStorageService()
+    private let userDefaults: UserDefaults
+    private var isRestoringSpec = false
 
     private var conversionTask: Task<Void, Never>?
     private var waveformTask: Task<Void, Never>?
     private var didBootstrap = false
 
     static let aacBitRatePresets: [Int] = [64_000, 128_000, 192_000, 256_000, 320_000]
+
+    init(userDefaults: UserDefaults = .standard) {
+        self.userDefaults = userDefaults
+        if let savedSpec = Self.loadSavedConversionSpec(from: userDefaults) {
+            isRestoringSpec = true
+            self.conversionSpec = savedSpec
+            isRestoringSpec = false
+        }
+    }
+
+    func applyPreset(_ preset: ConversionPreset) {
+        conversionSpec = preset.spec
+    }
+
+    private func persistConversionSpec() {
+        guard let data = try? JSONEncoder().encode(conversionSpec) else { return }
+        userDefaults.set(data, forKey: AppConstants.lastConversionSpecDefaultsKey)
+    }
+
+    private static func loadSavedConversionSpec(from defaults: UserDefaults) -> AudioConversionSpec? {
+        guard let data = defaults.data(forKey: AppConstants.lastConversionSpecDefaultsKey),
+              let spec = try? JSONDecoder().decode(AudioConversionSpec.self, from: data),
+              (try? spec.validate()) != nil else {
+            return nil
+        }
+        return spec
+    }
 
     func bootstrap() async {
         guard !didBootstrap else { return }
@@ -329,8 +363,6 @@ final class AudioConverterViewModel: ObservableObject {
             latestRecord = nil
             waveformSamples = []
 
-            conversionSpec.sampleRate = AudioSampleRate.nearest(to: metadata.sampleRate)
-            conversionSpec.channels = metadata.channelCount == 1 ? .mono : .stereo
             customOutputName = url.deletingPathExtension().lastPathComponent
             isLoadingSource = false
 
@@ -591,6 +623,40 @@ private struct ConverterWorkbenchView: View {
                 .font(.headline)
 
             VStack(alignment: .leading, spacing: 6) {
+                Text("快捷预设")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        ForEach(ConversionPreset.allCases) { preset in
+                            let isSelected = viewModel.conversionSpec == preset.spec
+                            Button {
+                                viewModel.applyPreset(preset)
+                            } label: {
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text(preset.title)
+                                        .font(.caption.weight(.semibold))
+                                    Text(preset.subtitle)
+                                        .font(.caption2)
+                                        .opacity(0.85)
+                                }
+                                .padding(.horizontal, 10)
+                                .padding(.vertical, 7)
+                                .foregroundStyle(isSelected ? Color.white : Color.primary)
+                                .background(
+                                    isSelected
+                                        ? Color.accentColor
+                                        : Color(.tertiarySystemGroupedBackground)
+                                )
+                                .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+                }
+            }
+
+            VStack(alignment: .leading, spacing: 6) {
                 Text("输出格式")
                     .font(.caption)
                     .foregroundStyle(.secondary)
@@ -785,10 +851,10 @@ private struct ConverterWorkbenchView: View {
 
     private func stageLabel(_ stage: ConversionProgress.Stage) -> String {
         switch stage {
-        case .preparing: return "正在准备..."
-        case .converting: return "正在流式转码..."
-        case .flushing: return "正在排空缓冲 (EOF Flush)..."
-        case .finalizing: return "正在原子发布输出文件..."
+        case .preparing: return String(localized: "正在准备...")
+        case .converting: return String(localized: "正在流式转码...")
+        case .flushing: return String(localized: "正在排空缓冲 (EOF Flush)...")
+        case .finalizing: return String(localized: "正在原子发布输出文件...")
         }
     }
 }
